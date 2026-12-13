@@ -1,0 +1,9 @@
+.git
+.env
+.env.*
+node_modules
+vendor
+database/*.sqlite
+storage/logs/*.log
+tests
+README.md
